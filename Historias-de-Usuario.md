@@ -20,3 +20,5 @@ Yo como [administrador], quiero [registrar nuevos usuarios] para [puedan hacer u
 Yo como [administrador], quiero [crear files (directorios)] para [guardar los archivos enviados por los usuarios].
 
 Yo como [administrador], quiero [recibir imágenes] para [hacer gestiones relacionadas a a la plataforma].
+
+![](https://genuinocloud.com/wp-content/uploads/2021/02/3-3.png)
