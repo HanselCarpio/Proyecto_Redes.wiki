@@ -86,4 +86,4 @@ Una vez seguido todos los procedimientos para descargar e instalar el software ,
 
 El primer paso que debemos realizar para poder utilizar el software es ejecutar el servidor TFTP , para esto debemos seleccionar el proyecto en el IDE instalado y dar clic en ejecutar
 
-
+![](file:///C:/Users/bryan/Pictures/Screenshots/Captura%20de%20pantalla%20(311).png)
