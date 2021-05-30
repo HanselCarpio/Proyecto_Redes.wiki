@@ -82,8 +82,12 @@ Como parte del proyecto, estos archivos con extencion .jar son utilizados para l
 
 Una vez seguido todos los procedimientos para descargar e instalar el software , se esta listo para empezar a utilizarlo. Este manual de usuario es una guía paso a paso para que los usuarios puedan aprender de manera sencilla y rápida como hacer uso del programa.
 
-## Ejecutar ServidoR TFTP
+## Ejecutar Servidor TFTP
 
-El primer paso que debemos realizar para poder utilizar el software es ejecutar el servidor TFTP , para esto debemos seleccionar el proyecto en el IDE instalado y dar clic en ejecutar
+El primer paso que debemos realizar para poder utilizar el software es ejecutar el servidor TFTP , para esto debemos seleccionar el proyecto en el IDE instalado y dar clic en ejecutar. Una vez ejecutado el proyecto el servidor se va a ejecutar en segundo plano y va a estar listo y a la espera de clientes mandando peticiones para enviar y/o recibir imágenes. 
 
-![](file:///C:/Users/bryan/Pictures/Screenshots/Captura%20de%20pantalla%20(311).png)
+## Ejecutar cliente TFTP
+
+
+
+
