@@ -20,5 +20,3 @@ Yo como [administrador], quiero [registrar nuevos usuarios] para [puedan hacer u
 Yo como [administrador], quiero [crear files (directorios)] para [guardar los archivos enviados por los usuarios].
 
 Yo como [administrador], quiero [recibir imágenes] para [hacer gestiones relacionadas a a la plataforma].
-
-file:///C:/Users/hanse/OneDrive/Escritorio/prueba/Proyecto_Redes-main/Captura%20de%20pantalla%20(83).png
