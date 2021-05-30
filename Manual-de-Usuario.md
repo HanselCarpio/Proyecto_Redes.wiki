@@ -86,8 +86,58 @@ Una vez seguido todos los procedimientos para descargar e instalar el software ,
 
 El primer paso que debemos realizar para poder utilizar el software es ejecutar el servidor TFTP , para esto debemos seleccionar el proyecto en el IDE instalado y dar clic en ejecutar. Una vez ejecutado el proyecto el servidor se va a ejecutar en segundo plano y va a estar listo y a la espera de clientes mandando peticiones para enviar y/o recibir imágenes. 
 
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(311).png)
+
+Si el administrador desea comprobar la creación de directorios (Carpetas) de los usuarios y que imágenes tiene cada uno, la dirección donde están almacenadas las carpetas es : Proyecto Redes (B63727_B40425)\Server_TFTP\Carpetas
+
 ## Ejecutar cliente TFTP
 
+El segundo paso a realizar es ejecutar el proyecto Client_TFTP , para poder hacer uso del mismo, para ello debemos seleccionar el proyecto Client_TFTP en el IDE que se esta utilizando y dar clic en ejecutar. Nota: Es muy importante que el servidor se este ejecutando para que el cliente se ejecute.
 
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(312).png)
+
+Una vez ejecutado el proyecto Client_TFTP, aparecerá una ventana donde hay que ingresar la dirección IP del servidor con el fin de empezar la conexión, para ello debemos acceder al cmd de windows y escribir "IPCONFIG" para saber la dirección IP. Nota: La dirección IP varía dependiendo de la red y el equipo a utilizar.
+
+Ventana donde se ingresa la dirección IP del servidor TFTP
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(314).png)
+
+CMD de Windows donde se debe ejecutar el comando IPCONFIG para obtener la dirección IP
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(315).png)
+
+Cuando se ingresa la dirección IP y después de darle clic al botón conectar, nos desplegará la siguiente ventana con las opciones de iniciar sesión y Registrarse como usuario primerizo.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(316).png)
+
+Si es la primera vez que se va a utilizar el software o no se encuentra registrado , debe ingresar un usuario y una contraseña válida para poder registrarse, una vez registrado se desplegará la siguiente ventana de confirmación.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(317).png)
+
+Si ya se encuentra registrado en el sistema, debe de iniciar sesión con las credenciales correctas, como lo hacen en el siguiente ejemplo.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(318).png)
+
+Una vez que el usuario inició sesión , la siguiente ventana se desplegará con dos opciones: Enviar y Recibir.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(319).png)
+
+* Opción enviar: Se debe presionar el botón de enviar si se desea enviar una imagen desde el cliente hasta el servidor, para ello debemos dar clic en el botón de enviar para que se nos despliegue un file chooser, en el cual seleccionaremos la imagen deseada y posteriormente daremos open para que se envíe la imagen.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(320).png)
+
+Cuando se envía la imagen , se nos actualizará el directorio que contiene las imágenes que fueron enviadas al servidor. Como se muestra en el siguiente ejemplo y en el lado derecho de la ventana se mostrará la imagen enviada.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(321).png) 
+
+* Opción recibir: Se debe presionar el botón de recibir si se desea descargar una imagen que se encuentra en la carpeta del usuario (Servidor), para ello debemos presionar el botón Recibir y se nos abrirá un file chooser donde seleccionaremos la ubicación en nuestro dispositivo para descargar la imagen deseada.
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(322).png)  
+
+![](https://github.com/HanselCarpio/Proyecto_Redes/blob/main/wiki_images/Captura%20de%20pantalla%20(323).png)
+
+
+
+  
 
 
