@@ -21,4 +21,4 @@ Yo como [administrador], quiero [crear files (directorios)] para [guardar los ar
 
 Yo como [administrador], quiero [recibir imágenes] para [hacer gestiones relacionadas a a la plataforma].
 
-![](https://genuinocloud.com/wp-content/uploads/2021/02/3-3.png)
+file:///C:/Users/hanse/OneDrive/Escritorio/prueba/Proyecto_Redes-main/Captura%20de%20pantalla%20(83).png
